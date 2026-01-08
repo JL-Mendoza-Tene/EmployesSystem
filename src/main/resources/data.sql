@@ -1,0 +1,25 @@
+
+INSERT INTO EMPLOYEE (ID, BIRTH_DATE, FIRST_NAME, LAST_NAME, MIDDLE_NAME, POSITION)
+VALUES
+(31, '1990-01-01', 'FirstNameDummy1', 'LastNameDummy1', 'MiddleNameDummy1', 'PositionDummy1'),
+(32, '1990-01-01', 'FirstNameDummy2', 'LastNameDummy2', 'MiddleNameDummy2', 'PositionDummy2'),
+(33, '1990-01-01', 'FirstNameDummy4', 'LastNameDummy4', 'MiddleNameDummy4', 'PositionDummy4'),
+(35, '1990-01-01', 'FirstNameDummy5', 'LastNameDummy5', 'MiddleNameDummy5', 'PositionDummy5'),
+(36, '1990-01-01', 'FirstNameDummy6', 'LastNameDummy6', 'MiddleNameDummy6', 'PositionDummy6'),
+(37, '1990-01-01', 'FirstNameDummy7', 'LastNameDummy7', 'MiddleNameDummy7', 'PositionDummy7'),
+(8, '1990-01-01', 'FirstNameDummy8', 'LastNameDummy8', 'MiddleNameDummy8', 'PositionDummy8'),
+(39, '1990-01-01', 'FirstNameDummy9', 'LastNameDummy9', 'MiddleNameDummy9', 'PositionDummy9'),
+(10, '1990-01-01', 'FirstNameDummy10', 'LastNameDummy10', 'MiddleNameDummy10', 'PositionDummy10'),
+(11, '1990-01-01', 'FirstNameExtra1', 'dummyCOPY', 'MiddleNameExtra1', 'PositionExtra1'),
+(12, '1990-01-01', 'FirstNameExtra2', 'dummyCOPY', 'MiddleNameExtra2', 'PositionExtra2'),
+(13, '1990-01-01', 'FirstNameExtra3', 'dummyCOPY', 'MiddleNameExtra3', 'PositionExtra3'),
+(14, '1985-03-15', 'Carlos', 'Ramirez', 'Eduardo', 'Analyst'),
+(15, '1992-07-21', 'Carla', 'Ramos', 'Isabel', 'Developer'),
+(16, '1988-11-30', 'Carmen', 'Rodriguez', 'Alejandra', 'Manager'),
+(17, '1995-05-10', 'Carolina', 'Romero', 'Beatriz', 'Designer'),
+(18, '1983-09-25', 'Cesar', 'Rivera', 'Antonio', 'Architect'),
+(19, '1991-02-14', 'Camila', 'Reyes', 'Fernanda', 'Tester'),
+(20, '1989-06-18', 'Cristian', 'Ruiz', 'Javier', 'Engineer'),
+(21, '1993-12-05', 'Claudia', 'Rojas', 'Patricia', 'Consultant'),
+(22, '1987-08-08', 'Conrado', 'Ramírez', 'Luis', 'Coordinator'),
+(23, '1994-04-19', 'Catalina', 'Román', 'María', 'Administrator');
